@@ -1,8 +1,11 @@
 # AI 비서실 (`ai-office-web`)
 
 비서실 · 메타 뮤즈 · 피클 AI가 함께 쓰는 **정적 웹 화면**입니다.
-GitHub Pages에 그대로 올라가고, 백엔드는 [`ai-office-relay`](https://github.com/kkiltae/ai-office-relay) 가 담당합니다.
+GitHub Pages에 그대로 올라가고, 백엔드는 [`ai-office-relay`](https://github.com/kkiltae/Kil2) 가 담당합니다.
 빌드 도구도, 프레임워크도, 의존성도 없습니다(HTML + CSS + 순수 JS).
+
+- 웹 저장소: https://github.com/kkiltae/Kil1 (Public)
+- 서비스 주소: https://kkiltae.github.io/Kil1/
 
 ```
 ai-office-web/
@@ -72,8 +75,7 @@ window.AI_OFFICE_CONFIG = {
 1. OAuth 클라이언트 ID 만들기 → 종류: **웹 애플리케이션**
 2. **승인된 JavaScript 원본** 에 배포 주소 등록
    - `https://kkiltae.github.io`
-   - `http://localhost:8000` (로컬 확인용)
-3. **승인된 리디렉션 URI** 는 GSI 팝업 방식이라 필수가 아닙니다.
+   - `http://localhost:8000` (로컬 확인용)3. **승인된 리디렉션 URI** 는 GSI 팝업 방식이라 필수가 아닙니다.
 
 ---
 
@@ -84,10 +86,10 @@ window.AI_OFFICE_CONFIG = {
 ```bash
 git push origin main
 # Settings > Pages > Build and deployment > Source: Deploy from a branch > main / (root)
-gh api -X POST repos/kkiltae/ai-office-web/pages -f 'source[branch]=main' -f 'source[path]=/'
+gh api -X POST repos/kkiltae/Kil1/pages -f 'source[branch]=main' -f 'source[path]=/'
 ```
 
-배포 주소: `https://kkiltae.github.io/ai-office-web/`
+배포 주소: `https://kkiltae.github.io/Kil1/`
 
 ---
 
